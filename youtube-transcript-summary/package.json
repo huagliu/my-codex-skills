@@ -1,0 +1,13 @@
+{
+  "name": "youtube-core-points-workflow",
+  "version": "1.0.0",
+  "description": "Generate Markdown summaries from YouTube transcripts.",
+  "type": "module",
+  "bin": {
+    "summarize-youtube": "./src/cli.js",
+    "write-youtube-summary": "./src/write_summary.js"
+  },
+  "scripts": {
+    "test": "node test/workflow.test.js"
+  }
+}
